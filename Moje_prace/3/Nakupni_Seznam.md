@@ -4,3 +4,10 @@ program na nakupni seznam
 - pokud zadas vse, napis end pro ukonceni cyklu otazek "co chces koupit"
 
 - potom ze seznamu odstrani end aby se nevypsalo jako polozka ke koupeni a nasledne vypise polozky ze seznamu
+
+
+-------V2-------
+
+opatření .lover() pro případ když zadáte end s velkými pismeny např.:(END, End atd.)
+
+když se rovnou zadá "end" program se ukončí
