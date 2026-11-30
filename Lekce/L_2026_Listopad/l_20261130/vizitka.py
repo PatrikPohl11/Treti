@@ -1,5 +1,5 @@
 #vizitka
-jmeno = input("Zadejte sve  Jmeno:").strip()
+jmeno = input("Zadejte sve Jmeno:").strip()
 prijmeni = input("Zadejte sve Prijmeni: ").strip()
 trida = input("Zadejte tridu do ktere chodite: ").strip().upper()
 
