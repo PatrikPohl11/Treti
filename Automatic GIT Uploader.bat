@@ -18,7 +18,7 @@ if errorlevel 1 cd /d d:\ & goto zmena
 :vyber
 choice /c qwer /n /m "Vyberte z nasledujicich moznosti: (1=D:\!Patrik\!Programovani\Python\Skola, 2=D:\!Patrik\!Programovani\Python\Skola_1C_2026-27\Treti, 3=Dokumenty\lokace_pro_skolni_komp, 4=Zadat vlastni lokaci)"
 
-if %errorlevel%==3 set loc=%USERPROFILE%\Documents\lokace_pro_skolni_komp & cd /d c:\ &goto zmena
+if %errorlevel%==3 set loc=%USERPROFILE%\Documents\Prog\Python\Skola1 & cd /d c:\ &goto zmena
 if %errorlevel%==2 set loc=D:\!Patrik\!Programovani\Python\Skola_1C_2026-27\Treti & cd /d d:\ & goto zmena
 if %errorlevel%==1 set loc=D:\!Patrik\!Programovani\Python\Skola & cd /d d:\ & goto zmena
 

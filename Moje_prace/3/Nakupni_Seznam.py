@@ -2,7 +2,7 @@
 
 # jednoduchy end
 
-print("=============== Nakupni seznam ===============")
+print("=============== Nakupni seznam ===============")             #
 seznam = []                                                    #prazdny nakupni seznam
 while True:                                                    #opakuje furt dokad nezadas "end"
     seznam.append(input("Zadej co chces nakoupit: (když sem zadas vse napis end)"))
