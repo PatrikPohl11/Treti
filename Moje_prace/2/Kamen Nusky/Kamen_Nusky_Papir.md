@@ -14,3 +14,8 @@ changelog:
 
   V3.1:
     - opraveno: spatne pocitani celkove vyhry/prohry pri remizach (když hra skoncila remizou hraci bod pricetlo ale "botovi ne" - takže pri pocitani vyher mohla nastat situace že hrac vyhraje i když by mel vyhrat bot)
+
+  V3.2
+    - pokročilejší systém výher
+        - přibylo počítadlo remíz
+        - nakonci při vypisování výher vypisuje kompletně kdo kolikrát vyhrál i s remizy
