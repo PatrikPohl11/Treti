@@ -1,0 +1,1 @@
+vybere nahodne číslo mezi 1-10 a nasledne se ho snazis uhodnout
